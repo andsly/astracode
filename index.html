@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AstraCode es una agencia universitaria de innovación informática especializada en el desarrollo de soluciones digitales y arquitectura tecnológica">
+    <meta name="keywords" content="tecnología, soporte técnico, redes, desarrollo web">
+    <meta name="author" content="AstraCode">
+    <link rel="stylesheet" href="estilo.css">    
+    <script src="script.js" defer></script> 
+    <title>AstraCode - Soluciones Informáticas</title>
+    <link rel="stylesheet" href="clima.css">
+</head>
+<body>
+
+    <header>
+        <h1>AstraCode</h1>
+        <nav>
+            <a href="#inicio">Inicio</a>
+            <a href="#servicios">Servicios</a>
+            <a href="#nosotros">Nosotros</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+    </header>
+    <main>
+<section id="clima">
+    <h2>Clima en tu ubicación</h2>
+    <p id="clima-ciudad">Cargando...</p>
+    <img id="clima-icono" alt="" hidden>
+    <p id="clima-temp"></p>
+    <p id="clima-desc"></p>
+    <p id="clima-humedad"></p>
+</section>
+<script src="js/geolocalizacion.js"></script>
+
+        <section id="inicio">
+            <h2>Bienvenidos a AstraCode</h2>
+            <p>
+                Bienvenido a AstraCode Labs | Soluciones Informáticas a tu Medida.
+                Combinamos creatividad, lógica de programación y tecnología de vanguardia 
+                para dar vida a tus proyectos. Desde aplicaciones web y prototipado UI/UX
+                hasta la integración de hardware y redes, entregamos resultados eficientes
+                y con estándares de nivel profesional.
+            </p>
+            <p class="horario-destacado">🕒 <strong>Horario de atención:</strong> Lunes a Viernes de 9:00 a.m. a 6:00 p.m.</p>
+        </section>
+
+        <section id="servicios">
+            <h2>Nuestros Servicios y Costos</h2>
+            <p>Consulta nuestros servicios profesionales disponibles y tarifas estimadas:</p>
+
+            <table class="tabla-servicios">
+                <thead>
+                    <tr>
+                        <th>Servicio</th>
+                        <th>Descripción breve</th>
+                        <th>Costo Estimado</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Desarrollo Web</td>
+                        <td>Plataformas responsivas y adaptadas a móviles.</td>
+                        <td>$1,500 MXN</td>
+                    </tr>
+                    <tr>
+                        <td>Arquitectura de Redes</td>
+                        <td>Configuración de subinterfaces, VLANs y seguridad.</td>
+                        <td>$1,200 MXN</td>
+                    </tr>
+                    <tr>
+                        <td>Modelado de Datos</td>
+                        <td>Diseño y conexión de bases de datos MySQL.</td>
+                        <td>$1,000 MXN</td>
+                    </tr>
+                    <tr>
+                        <td>Prototipado UI/UX</td>
+                        <td>Diseño de interfaces en alta fidelidad (Figma).</td>
+                        <td>$900 MXN</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <article>
+                <h3>Desarrollo Web Multiplataforma</h3>
+                <p>
+                    Creamos sitios y plataformas web ágiles, receptivas y optimizadas para cualquier
+                    dispositivo. Implementamos estructuras de código limpio con lógica estructurada
+                    y orientada a objetos para garantizar aplicaciones seguras, rápidas y preparadas
+                    para integrarse con servicios backend.
+                </p>
+                <h4>Servicios Incluidos</h4>
+                <ul>
+                    <li>Maquetación responsiva en HTML, CSS y controladores de interfaz.</li>
+                    <li>Desarrollo de lógica de aplicación y conexión de API REST.</li>
+                    <li>Optimización de tiempo de carga y compatibilidad móvil.</li>
+                    <li>Pruebas de integración y control de versiones mediante Git.</li>
+                </ul>
+            </article>
+                
+            <article>
+                <h3>Arquitectura y Seguridad en Redes</h3>
+                <p>Diseño de infraestructura de red robusta, implementación de protocolos de enrutamiento, VLANs y listas de control de acceso.</p>
+            </article>
+
+            <article>
+                <h3>Modelado e Integración de Datos</h3>
+                <p>Gestión de bases de datos relacionales, normalización y consultas optimizadas para un rendimiento seguro y eficiente.</p>
+            </article>
+
+            <article>
+                <h3>Prototipado e Interacción UI/UX</h3>
+                <p>Transformación de ideas y wireframes en interfaces visuales atractivas y centradas en la mejor experiencia de usuario.</p>
+            </article>
+
+            <article>
+                <h3>Desarrollo de Proyectos IoT y Automatización</h3>
+                <p>Implementación de sistemas automatizados y control de dispositivos inteligentes orientados al entorno tecnológico.</p>
+            </article>
+        </section>
+
+        <section id="nosotros">
+            <h2>Sobre Nosotros y Ubicación</h2>
+            <article>
+                <h3>Misión</h3>
+                <p>
+                    Transformar ideas y requerimientos complejos en aplicaciones digitales, redes
+                    eficientes e interfaces intuitivas, brindando soluciones tecnológicas de calidad
+                    mientras impulsamos la formación práctica de los futuros líderes en TI.
+                </p>
+            </article>
+
+            <div class="mapa-contenedor">
+                <h3>Nuestra Ubicación</h3>
+                <p>Encuéntranos en nuestras instalaciones principales:</p>
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3391.312158931163!2d-106.4245!3d31.6904!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMzHCsDQxJzI1LjQiTiAxMDbCsDI1JzI4LjIiVw!5e0!3m2!1ses!2smx!4v1650000000000!5m2!1ses!2smx" 
+                    width="100%" 
+                    height="300" 
+                    style="border:0;" 
+                    allowfullscreen="" 
+                    loading="lazy" 
+                    title="Mapa de ubicación AstraCode">
+                </iframe>
+            </div>
+        </section>
+
+        <section id="contacto">
+            <h2>Solicita Asistencia Técnica</h2>
+            <p>Completa el siguiente formulario para registrar tu solicitud:</p>
+
+            <!-- CONEXIÓN BACKEND: Se enlaza al procesador PHP mediante POST -->
+            <form action="procesar_contacto.php" method="POST"> 
+                <div class="form-group">
+                    <label for="nombre">Nombre completo</label>
+                    <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="correo">Correo electrónico</label>
+                    <input type="email" id="correo" name="correo" placeholder="ejemplo@dominio.com" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="telefono">Teléfono de contacto</label>
+                    <input type="tel" id="telefono" name="telefono" placeholder="656-000-0000" required>
+                </div>
+
+                <!-- REQUISITO: Selección de un servicio de la lista permitida -->
+                <div class="form-group">
+                    <label for="servicio">Tipo de Servicio</label>
+                    <select id="servicio" name="servicio" required style="width: 100%; padding: 8px; margin-top: 5px;">
+                        <option value="">Seleccione un servicio</option>
+                        <option value="Soporte Técnico">Soporte Técnico</option>
+                        <option value="Desarrollo Web">Desarrollo Web</option>
+                        <option value="Consultoría">Consultoría</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="mensaje">Descripción del problema</label>
+                    <textarea id="mensaje" name="mensaje" rows="4" placeholder="Describe brevemente el soporte que necesitas..." maxlength="250" required></textarea>
+                    <small id="contador-caracteres">Caracteres restantes: 250</small>
+                </div>
+
+                <div class="form-actions">
+                    <button type="submit">Enviar solicitud</button>
+                    <button type="reset">Limpiar</button>
+                </div>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 AstraCode - Todos los derechos reservados. Soluciones Informáticas Universitarias.</p>
+    </footer>
+</body>
+</html>

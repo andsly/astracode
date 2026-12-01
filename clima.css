@@ -1,0 +1,18 @@
+#clima {
+    box-sizing: border-box;
+    width: 90%;
+    max-width: 800px;
+    margin: 30px auto;
+    padding: 25px;
+    background: white;
+    border-left: 6px solid #1b365d;
+    border-radius: 10px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.08);
+    text-align: center;
+}
+#clima h2 { margin-top: 0; color: #1b365d; }
+#clima p { margin: 6px 0; }
+#clima-ciudad { font-size: 1.2rem; font-weight: bold; }
+#clima-icono { width: 100px; height: 100px; }
+#clima-temp { font-size: 2.5rem; font-weight: bold; color: #1b365d; }
+#clima-desc { text-transform: capitalize; }
